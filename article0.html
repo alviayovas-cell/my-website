@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <header>
+        <h3 align="right"><a href="#Contact">Contact Us</a></h3>
+        <h1>World's Most Popular Web Browsers</h1>
+       <ul>
+        <li><a href="#GoogleChrome">   Google Chrome </a></li>
+        <li><a href="#MozillaFirefox">  Mozilla Firefox </a></li>
+        <li><a href="#MicrosoftEdge">  Microsoft Edge </a></li>
+    </ul>
+
+</header>
+<!--
+/*What are Semantic Elements?
+A semantic element clearly describes its meaning to both the browser and the developer.
+Examples of non-semantic elements: <div> and <span> - Tells nothing about its content.
+Examples of semantic elements: <img>, <table>, and <article> - Clearly defines its content.
+Semantic Elements in HTML
+Many web sites contain HTML code like: <div id="nav"> <div class="header"> <div id="footer"> 
+to indicate navigation, header, and footer.
+
+In HTML there are several semantic elements that can be used to define different parts of a web page:  
+<article> <aside> <details> <figcaption> <figure>
+<footer> <header> <main> <mark> <nav> <section> <summary> <time>
+*/
+-->
+
+<main>
+    <hr>
+<article id="GoogleChrome">
+    <h2>Google Chrome</h2>
+  <section>
+    <h3>About Chrome</h3>
+  <p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
+</section>
+<section>
+    <h3>Details About Google Chrome</h3>
+ <p>Google Chrome browser is a free web browser used for accessing the internet and running web-based applications. <br> The Google Chrome browser is based on the Open Source Chromium web browser project. <br> Google released Chrome in 2008 and issues several updates a year.</p>
+    <p>Chrome keeps you safe and sound with its built-in malware and phishing protection. It has safe browsing technology <br> and will show you a warning message before you visit a site that is suspicious. <br> Chrome also automatically updates, so you always have the latest and most up-to-date version.</p>
+</section>
+</article>
+<hr>
+<article id="MozillaFirefox"> 
+  <h2>Mozilla Firefox</h2>
+  <section>
+    <h3>About Firefox</h3>
+    <p>Mozilla Firefox is an open-source web browser developed by Mozilla. <br>Firefox has been the second most popular web browser since January, 2018.</p>
+  </section>
+<section>
+    <h3>Details About Firefox</h3>
+ <p>Mozilla Firefox, or simply Firefox, is a free and open source web browser developed by the Mozilla Foundation <br>and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages,<br> which implements current and anticipated web standards.</p>
+</section>
+</article>
+<hr>
+<article id="MicrosoftEdge">
+  <h2>Microsoft Edge</h2>
+  <p>Microsoft Edge is a web browser developed by Microsoft, released in 2015. Microsoft Edge replaced Internet Explorer.</p>
+<p>Microsoft Edge is a web browser developed by Microsoft, designed to replace Internet Explorer. It offers faster browsing, <br> smoother performance, and improved security features.</p>
+<p>Its helpfully customizable home page, speed, Collections feature, built-in screenshot tool, stackable tabs,<br> and progressive web app support are just a few of the browser's appealing features. Edge is the default web browser in Windows 11,<br> and there are some Microsoft-specific links that only it can load.</p>
+</article>
+<hr>
+<article id="Contact">
+    <h2>Contact Me.</h2>
+<form action="" method="get">
+    <p>
+       
+<label for="fname" >First Name :</label><input type="text" id="fname" name="fname"></p>
+<p><label for="mname">Middle Name : </label><input type="text" name="mname" id="mname"> </p>
+<p><label for="lname" >Last Name :</label><input type="text" id="lname" name="lname">
+</p>
+<p>
+    <label for="pwd" >Password :</label>
+    <input type="password" id="pwd" pwd="pwd" required;></p>
+    <p>
+    <label for="PhoneNo" >Mobile No :</label>
+    <input type="tel" id="PhoneNo" name="PhoneNo" placeholder="9876543210"
+ required  >
+ <p>
+    <label for="Age" >Age :</label>
+    <input type="number" id="Age" name="Age" min="18" max="60" step=""
+ required  >     
+</p>
+<p>
+    <label for="Qual" >Qualification :</label>
+    
+    <select name="Qual" id="Qual" multiple >
+        <optgroup label="Engineering">
+            <option value="BE">BE</option>
+            <option value="ME">ME</option>
+        </optgroup>
+        <optgroup label="Arts & Science">
+            <option value="BSc">BSc</option>
+            <option value="MSc" selected>MSc</option>
+            <option value="MCA">MCA</option>
+            <option value="MBA">MBA</option>
+        </optgroup>
+    </select>      
+</p>
+<p>
+    <label for="Qual1" >Qualification1 :</label>
+    <input type="text" name="Qual1" id="Qual1" list="Qual1-List" >
+<datalist id="Qual1-List" >
+      
+        <option value="BE" ></option>
+        <option value="ME"></option>       
+        <option value="BSc"></option>
+        <option value="MSc"></option>
+        <option value="MCA" selected></option>
+        <option value="MBA"></option>
+       </datalist>
+   
+</p>
+<br>
+<p>
+    <fieldset>
+         <legend>Select Your Games </legend>
+        <input type="checkbox" name="games" id="Cricket" value="Cricket">
+        <label for="Cricket">Cricket</label>
+        <input type="checkbox" name="games" id="Football" value="Football">
+        <label for="Football">Football</label>
+        <input type="checkbox" name="games" id="Chess" value="Chess">
+        <label for="Chess">Chess</label>        
+        <input type="checkbox" name="games" id="Tennis" value="Tennis">
+        <label for="Tennis">Tennis</label>
+        <input type="checkbox" name="games" id="kabadi" value="kabadi">
+        <label for="kabadi">kabadi</label>
+
+    </fieldset>
+</p><br>
+    <p>
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" name="gender" id="Male" value="Male">
+        <label for="Male">Male</label>
+        <input type="radio" name="gender" id="FeMale"value="FeMale">
+        <label for="FeMale">FeMale</label>
+    </fieldset></p>
+<center>
+    <button type="button" onclick="alert('Hello World!')">Click Me!</button>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button> </center>
+</form>
+</article>
+</main>
+<footer>
+    <p>&lt;&lt;&lt;&copy;<a href="about.html">About Us</a>&gt;&gt;&gt;</p>
+
+<a href="#">Back to Top</a></footer>
+</body>
+</html> 
